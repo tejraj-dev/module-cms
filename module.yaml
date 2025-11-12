@@ -1,0 +1,13 @@
+name: cms
+display_name: Cms
+description: Cms module
+version: 1.0.0
+author: ''
+dependencies: []
+menu_items:
+- name: cms_menu
+  title: Cms
+  url: /cms/
+  icon: fas fa-cube
+  order: 100
+  required_permissions: []
